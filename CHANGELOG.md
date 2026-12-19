@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -37,6 +37,17 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
+-   [`4ed94de`](https://github.com/stdlib-js/stdlib/commit/4ed94de6f1fdc8791b3a08e0719bb42a235db439) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mgf` [(#17112)](https://github.com/stdlib-js/stdlib/pull/17112) _(by Razeen Shaheed)_
+-   [`ea63a38`](https://github.com/stdlib-js/stdlib/commit/ea63a387afb43c8292023d5c9ba9318e1fbec0f6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/cdf` [(#17111)](https://github.com/stdlib-js/stdlib/pull/17111) _(by Razeen Shaheed)_
+-   [`fc8e9b9`](https://github.com/stdlib-js/stdlib/commit/fc8e9b9bd9e7afdd3ca2167fd657f2975ed5673b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/quantile` [(#17113)](https://github.com/stdlib-js/stdlib/pull/17113) _(by Razeen Shaheed)_
+-   [`50095ec`](https://github.com/stdlib-js/stdlib/commit/50095ecb4a22b0dc9bbbb3c1e1ef2a7cc5722b94) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/variance` [(#17116)](https://github.com/stdlib-js/stdlib/pull/17116) _(by Razeen Shaheed)_
+-   [`dc90b73`](https://github.com/stdlib-js/stdlib/commit/dc90b737145b1dbca175b55551b7e8b5f37a1f6e) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/skewness` [(#17114)](https://github.com/stdlib-js/stdlib/pull/17114) _(by Razeen Shaheed)_
+-   [`bd3ae68`](https://github.com/stdlib-js/stdlib/commit/bd3ae68bb37093e5b001053458431c42e5fea000) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/stdev` [(#17115)](https://github.com/stdlib-js/stdlib/pull/17115) _(by Razeen Shaheed)_
+-   [`967dfa3`](https://github.com/stdlib-js/stdlib/commit/967dfa38b828c1db71e566ac5266ba177911d303) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mode` [(#17073)](https://github.com/stdlib-js/stdlib/pull/17073) _(by Razeen Shaheed)_
+-   [`0fb0fe9`](https://github.com/stdlib-js/stdlib/commit/0fb0fe97d297d07b23c37f8cebbb2120b529fa02) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/mean` [(#17072)](https://github.com/stdlib-js/stdlib/pull/17072) _(by Razeen Shaheed)_
+-   [`099bb29`](https://github.com/stdlib-js/stdlib/commit/099bb29c8a8a0ff5f115cebf4d592fb4b555a626) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/kurtosis` [(#17071)](https://github.com/stdlib-js/stdlib/pull/17071) _(by Razeen Shaheed)_
+-   [`23893aa`](https://github.com/stdlib-js/stdlib/commit/23893aa10ae9376cd48d3702a87c546b67113f91) - **refactor:** use `constants/float64/nan` in `stats/base/dists/erlang/entropy` [(#17069)](https://github.com/stdlib-js/stdlib/pull/17069) _(by Razeen Shaheed)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`622f433`](https://github.com/stdlib-js/stdlib/commit/622f43311919d8e8a81396d8183bebcb441eafca) - **test:** migrate `stats/base/dists/erlang/pdf` to ULP-based assertions [(#16092)](https://github.com/stdlib-js/stdlib/pull/16092) _(by Philipp Burckhardt, Athan Reines)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
@@ -78,7 +89,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Kamal Singh Rautela
@@ -87,6 +98,7 @@ A total of 8 people contributed to this release. Thank you to the following cont
 -   Neeraj Pathak
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   anee3
 
 </section>
